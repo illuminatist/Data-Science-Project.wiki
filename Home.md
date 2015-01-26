@@ -5,23 +5,29 @@ Like I said this is area I wanted to read for sometime now and am as much a begi
  * The following week (1-7Feb) refine, prune and choose a few of them for a thorough reading and focus on them in the weeks following that. 
  * Our target in about two months should be a fair understanding of a paper from the field by a quick reading.
 
-<h2> Optimization and statistics </h2>
-1 A whole list of papers from [DB's robust optimization](http://www.mit.edu/~dbertsim/papers.html#Robust).
+## Optimization and statistics 
+A. A whole list of papers from [DB's robust optimization](http://www.mit.edu/~dbertsim/papers.html#Robust).
  * Overview papers like this would be best starters: Robust and Data-Driven Optimization: Modern Decision-Making Under Uncertainty.
  * Specific applications like that of [KN's](http://people.sutd.edu.sg/~natarajan_karthik/?page_id=2) or [IP's](http://faculty.insead.edu/ioana-popescu/) (both his students)
-  * Theory papers to get the broad idea: 
-   * Tight Bounds on Expected Order Statistics 
-   * PROBABILISTIC COMBINATORIAL OPTIMIZATION: MOMENTS, SEMIDEFINITE PROGRAMMING, AND ASYMPTOTIC BOUNDS
-   * Optimal Inequalities in Probability Theory: A Convex Optimization Approach
-   * An SDP Approach to Optimal Moment Bounds for Convex Classes of Distributions 
+  * [Theory papers to get the broad idea](#ExplainOrderStats): 
+    1. Tight Bounds on Expected Order Statistics
+    1. Probabilistic Combinatorial Optimization: Moments, SDP, And Asymptotic Bounds
+    1. Optimal Inequalities in Probability Theory: A Convex Optimization Approach
+    1. An SDP Approach to Optimal Moment Bounds for Convex Classes of Distributions 
   * and applications to see how they are used:
-   * On Theoretical and Empirical Aspects of Marginal Distribution Choice Models 
-   * Beyond Risk: Ambiguity in Supply Chains 
-   * A Data-Driven Heuristic for Inventory Models with Incomplete Demand Information using Robust Partitioning 
-   * Robustness to Dependency in Portfolio Optimization Using Overlapping Marginals
+    1. On Theoretical and Empirical Aspects of Marginal Distribution Choice Models 
+    1. Beyond Risk: Ambiguity in Supply Chains 
+    1. A Data-Driven Heuristic for Inventory Models with Incomplete Demand Information using Robust Partitioning 
+    1. Robustness to Dependency in Portfolio Optimization Using Overlapping Marginals
 
-2. TODO
+B. TODO
 
-<h2> Fx modeling </h2>
+## Fx modeling
 * TODO
 
+## Quick summaries
+1. <a name="ExplainOrderStats">Order statistics</a>
+  * David & Nagaraja, Order statistics, Wiley
+  * Arnold & Balakrishnan, Relations, bounds and approximations for order statistics, LNCS Springer
+
+The goal is to bound the higher order statistics of a given set of random variable preferably in a distribution-free manner. Bounds exist (Grumbel, Arnold & Groenvald, Hartley & David) under certain assumptions like independence or identical means and variances. Aa explain how to compute such bounds (not necessarily tight) using bisection search method and shows its application to option pricing.
