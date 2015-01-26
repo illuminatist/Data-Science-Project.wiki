@@ -30,4 +30,4 @@ B. TODO
   * David & Nagaraja, Order statistics, Wiley
   * Arnold & Balakrishnan, Relations, bounds and approximations for order statistics, LNCS Springer
 
-The goal is to find bounds on the higher order statistics of a given set of random variable preferably in a distribution-free manner. Bounds exist (Grumbel, Arnold & Groenvald, Hartley & David) under certain assumptions like independence or identical means and variances. [A]a explain how to compute such bounds (not necessarily tight) using bisection search method and shows its application to option pricing.
+The goal is to find bounds on the higher order statistics of a given set of random variable preferably in a distribution-free manner. Bounds exist (Grumbel, Arnold & Groenvald, Hartley & David) under certain assumptions like independence or identical means and variances. [Aa] explain how to compute such bounds (not necessarily tight) using bisection search method and shows its application to option pricing.
