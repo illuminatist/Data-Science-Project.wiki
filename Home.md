@@ -36,3 +36,15 @@ The goal is to find bounds on the higher order statistics of a given set of rand
   * J. M. Steele, Probability Theory and Combinatorial Optimization, SIAM Series in Applied Math.
 
 and has been applied to problems like linear assignment, longest path, etc. It also shows numerical example of project management. Reference 18 in [Ab] might have further example for its applications.
+
+##Summary: Robust and Data Driven Optimization
+
+The author talks about optimization problem that are solved using linear programming are not an appropriate method fo making decisions. **Reason: ** Most of the coefficients are forecasted values which have certain amount of uncertainty(different from risk). Therefore solving the optimization problem for the scenario where all the  coefficients assume their worst value would be a more conservative approach. **Robust Optimization** Some where in the middle of nominal and conservative strategy, provides optimized solution even if certain percent of the coefficients assume their worst values.
+
+Author provides a framework to apply robust optimization which is computationally tractable. This framework  is based on **strong duality** of linear programming.
+
+Some example problem domain: **Portfolio Management**, **Inventory Management**, **Capital Allocation**(Binary Programming Problem).
+
+Author also talks about Dynamic Decision Decision making under uncertainty. Talks about some multi-stage stochastic models which are used for making dynamic decision but have to consider all the circumstances making the problem intractable. All the there are errors in estimation made therefore the problem addressed is not the true problem.
+
+Author provides a tractable framework for dynamic decision making,  which provides deeper insights by considering uncertainty and also incorporate additional information received by the decision maker with time.
