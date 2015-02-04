@@ -39,7 +39,7 @@ and has been applied to problems like linear assignment, longest path, etc. It a
 
 ##Summary: Robust and Data Driven Optimization
 
-The author talks about optimization problem that are solved using linear programming are not an appropriate method fo making decisions. **Reason: ** Most of the coefficients are forecasted values which have certain amount of uncertainty(different from risk). Therefore solving the optimization problem for the scenario where all the  coefficients assume their worst value would be a more conservative approach. **Robust Optimization** Some where in the middle of nominal and conservative strategy, provides optimized solution even if certain percent of the coefficients assume their worst values.
+The author talks about optimization problem that are solved using linear programming are not an appropriate method fo making decisions. **Reason:** Most of the coefficients are forecasted values which have certain amount of uncertainty(different from risk). Therefore solving the optimization problem for the scenario where all the  coefficients assume their worst value would be a more conservative approach. **Robust Optimization** Some where in the middle of nominal and conservative strategy, provides optimized solution even if certain percent of the coefficients assume their worst values.
 
 Author provides a framework to apply robust optimization which is computationally tractable. This framework  is based on **strong duality** of linear programming.
 
