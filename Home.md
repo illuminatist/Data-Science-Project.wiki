@@ -1,4 +1,4 @@
-Welcome to the Data-Science-Project wiki! This is for sharing ideas refereneces and resources regarding data science project.
+Welcome to the Data-Science-Project wiki! This is for sharing ideas references and resources regarding data science project.
 
 Like I said this is area I wanted to read for sometime now and am as much a beginner as you are. Lets start by looking into some models and the underlying optimization (leaving out proofs and technical details) and the pick some areas of application. I quickly picked a few papers and made the below list.  
  * Let us spend a week (until 31Jan) preparing the list with all relevant material we can find. 
