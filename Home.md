@@ -51,3 +51,5 @@ Some example problem domain: **Portfolio Management**, **Inventory Management**,
 Author also talks about Dynamic Decision Decision making under uncertainty. Talks about some multi-stage stochastic models which are used for making dynamic decisions but have to consider all the circumstances making the problem intractable. There are errors in estimation at one stage that could propagate to the next, therefore the problem addressed is not the true problem.
 
 Author provides a tractable framework for dynamic decision making,  which provides deeper insights by considering uncertainty and also incorporate additional information received by the decision maker with time.
+
+Look back options http://www.investopedia.com/terms/l/lookbackoption.asp
