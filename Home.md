@@ -38,7 +38,6 @@ The goal is to find bounds on the higher order statistics of a given set of rand
 and has been applied to problems like linear assignment, longest path, etc. It also shows numerical example of project management. Reference 18 in [Ab] might have further example for its applications.
 
 ### Summary: Robust and Data Driven Optimization
-
 The author talks about linear optimization problem that account for uncertainty in coefficient for making decisions. **Reason:** Most of the coefficients are forecasted values which come with some amount of uncertainty(different from risk). Therefore solving the optimization problem for the scenario where all the  coefficients assume their worst value would be a more conservative approach. **Robust Optimization** Some where in the middle of nominal and conservative strategy, provides optimal solution even if certain percent of the coefficients assume their worst values. A more pragmatic alternative is to consider the ellipsoidal regions of uncertainty leading to an SOCP or polyhedral regions where it remains an LP.
 
 The following give an overview of the solving techniques:
@@ -53,3 +52,13 @@ Author also talks about Dynamic Decision Decision making under uncertainty. Talk
 Author provides a tractable framework for dynamic decision making,  which provides deeper insights by considering uncertainty and also incorporate additional information received by the decision maker with time.
 
 Look back options http://www.investopedia.com/terms/l/lookbackoption.asp
+
+### Application to *Choice modeling*
+Choice models involve building the hierarchical structure of a given set of choices and fit a model that faithfully represents the underlying distribution of social choice. Parameters are fit to data collected from social experiments. Multinomial logit and mixed logit (Logits) (by McFadden et al) are fairly standard choice models. Hetrogeneity estimation model (HEM) by (Evgeniou et al) is much more recent. Marginal distribution model (MDM) by (Natarajan et al) is yet another alternative.
+
++ [Logits and Probits](http://eml.berkeley.edu/~train/distant.html)
++ HEM: A Convex Optimization Approach to Modeling Consumer Heterogeneity in Conjoint Estimation
++ MDM: On Theoretical and Empirical Aspects of Marginal Distribution Choice Models
+
+### Application to *Option pricing*
+Bounding risks and evaluating options, possibly in a multi-stage approach.
