@@ -47,18 +47,28 @@ The following give an overview of the solving techniques:
 Author provides a framework to apply robust optimization which is computationally tractable (remains LP rather than becoming SOCP). This framework  is based on **strong duality** of linear programming.
 Some example problem domain: **Portfolio Management**, **Inventory Management**, **Capital Allocation**(Binary Programming Problem).
 
-Author also talks about Dynamic Decision Decision making under uncertainty. Talks about some multi-stage stochastic models which are used for making dynamic decisions but have to consider all the circumstances making the problem intractable. There are errors in estimation at one stage that could propagate to the next, therefore the problem addressed is not the true problem.
+Author also talks about Dynamic Decision making under uncertainty. Talks about some multi-stage stochastic models which are used for making dynamic decisions but have to consider all the circumstances making the problem intractable. There are errors in estimation at one stage that could propagate to the next, therefore the problem addressed is not the true problem.
 
 Author provides a tractable framework for dynamic decision making,  which provides deeper insights by considering uncertainty and also incorporate additional information received by the decision maker with time.
 
 Look back options http://www.investopedia.com/terms/l/lookbackoption.asp
 
 ### Application to *Choice modeling*
-Choice models involve building the hierarchical structure of a given set of choices and fit a model that faithfully represents the underlying distribution of social choice. Parameters are fit to data collected from social experiments. Multinomial logit and mixed logit (Logits) (by McFadden et al) are fairly standard choice models. Hetrogeneity estimation model (HEM) by (Evgeniou et al) is much more recent. Marginal distribution model (MDM) by (Natarajan et al) is yet another alternative.
+Choice models (also called conjoint analysis) involve recovering the underlying distribution of social choice or how various users choose from their various options. Parameters are fit to data collected from social experiments. Multinomial logit and mixed logit (Logits) (by McFadden et al) are fairly standard choice models. Hetrogeneity estimation model (HEM) by (Evgeniou et al) is much more recent. Marginal distribution model (MDM) by (Natarajan et al) is yet another alternative.
 
-+ [Logits and Probits](http://eml.berkeley.edu/~train/distant.html)
+The standard model is to write preference of user $i$ to choice $j$ as the sum of utility (usually a linear product of user profile of $j$ $x_{ij}$ and the user's partworth or utility $\beta_i$) plus some noise $\epsilon_{ij}$:
+
+![ChoiceEquation](http://bit.ly/1JdpIdq) [LinkToEquation](http://bit.ly/1JdpIdq)
+
+The error terms $\epsilon_{ij}$ are correlated and are assumed to come from Extreme Value Distribution family (Gumbell, Frechet or Wiebull) to ensure the integral remains tractable. Gumbell distribution for errors allows a closed form for the utility probabilities. The $\alpha_i$ that encodes how user choices vary from the mean (first stage prior) are drawn from a gaussian ($g$). The setup is Hierarchical Bayes (HB) that resorts to sampling when not analytically tractable. An alternative is the method of Evginou, et. al. that puts it into a loss minimization framework with a suitable regularizer. The method Natarajan and others is a semi-parametric model to achieve the same.
+
++ [Multinomial, Nested and Mixed Logits](http://eml.berkeley.edu/~train/distant.html) Logit models have been long used in economics and social science literature.
 + HEM: A Convex Optimization Approach to Modeling Consumer Heterogeneity in Conjoint Estimation
 + MDM: On Theoretical and Empirical Aspects of Marginal Distribution Choice Models
+
+### Application to *Portfolio estimation*
+
++ Regularized robust portfolio estimation
 
 ### Application to *Option pricing*
 Bounding risks and evaluating options, possibly in a multi-stage approach.
