@@ -70,6 +70,8 @@ Data on the web:
 + [Yahoo Labs dataset](http://webscope.sandbox.yahoo.com/catalog.php?datatype=r)
 + GroupLens data
 
+TODO: Modeling with different regularizers + Application to different kinds of data
+
 ### Application to *Portfolio estimation*
 
 + Regularized robust portfolio estimation
