@@ -66,6 +66,10 @@ The error terms $\epsilon_{ij}$ are correlated and are assumed to come from Extr
 + HEM: A Convex Optimization Approach to Modeling Consumer Heterogeneity in Conjoint Estimation
 + MDM: On Theoretical and Empirical Aspects of Marginal Distribution Choice Models
 
+Data on the web:
++ [Yahoo Labs dataset](http://webscope.sandbox.yahoo.com/catalog.php?datatype=r)
++ GroupLens data
+
 ### Application to *Portfolio estimation*
 
 + Regularized robust portfolio estimation
