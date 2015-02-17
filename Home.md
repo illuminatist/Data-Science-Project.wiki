@@ -82,7 +82,8 @@ Bounding risks and evaluating options, possibly in a multi-stage approach.
 
 ### The plan
 A simple start will be to compare the performance of the above three models on different kinds of data. This will give us some hands-on experience while slowing making our way into it. The code for Logits will be available in R. HEM can be implemented in a fairly simple manner in R, Matlab or Python. MEM is the only one that might need some effort. 
-    + The work of HEM might have a good scope for improvement by trying to see if there are other forms of regularization that will perform better? 
-    + Or if certain kinds of regularizers suit some kinds of data better.
-    + I am not sure but we can check how this relates/compares to matrix completion with L_1: code for this will be available.
+  * The work of HEM might have a good scope for improvement by trying to see if there are other forms of regularization that will perform better? 
+  * Or if certain kinds of regularizers suit some kinds of data better.
+  * I am not sure but we can check how this relates/compares to matrix completion with L_1: code for this will be available.
+
 The next problem in the list is Regularized Robust Portfolio Estimation (RRPE). These two models overlap in the regularization aspect but RRPE is where real stochastic programming begins.
